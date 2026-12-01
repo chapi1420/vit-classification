@@ -12,16 +12,12 @@ This project demonstrates an **advanced implementation of the Vision Transformer
 ## 📁 Project Structure
 
 ```
-vit-cifar10/
-├── notebook/                 # Main Jupyter Notebook implementation
-├── .vscode/                  #basic setting configurations
-├──.github/
-├──src/                       #empty as project done or google colab
-├──scripts/                   #empty as project done using google colab
-├── vit_training.log          # Log of all training runs
-├── vit_checkpoints.zip       # Zipped model checkpoints (10, 20, 30 epochs)
-├── plots/                    # (Optional) Training plots for loss & accuracy
-└── README.md                 # Project overview (this file)
+vit-classification/
+├── notebook/vit_cifar10.ipynb   # Full implementation, training and evaluation (run on Google Colab)
+├── vit_training.log             # Log of every training run (loss and accuracy per epoch)
+├── vit_checkpoints.zip          # Model checkpoints after 10, 20 and 30 epochs
+├── test/                        # Tests
+└── README.md
 ```
 
 ---
@@ -43,11 +39,11 @@ We trained ViT on CIFAR-10 using the following epoch settings:
 
 | Epochs | Best Val Accuracy |
 | ------ | ----------------- |
-| 10     | 0.7098            |
-| 20     | 0.7754            |
-| 30     | 0.8093            |
+| 10     | 70.98%            |
+| 20     | 77.54%            |
+| 30     | 80.93%            |
 
-> Replace `XX.XX%` with your actual best validation accuracy per run.
+**Best result: 80.93% validation accuracy** after 30 epochs, trained from scratch (no pretraining) on 32×32 images.
 
 All models were saved as `.pth` files, and logs were stored for reproducibility.
 
